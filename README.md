@@ -172,4 +172,4 @@ It runs on a CPU in about a minute.
 
 - v1 follows the course "AI A-Z [2026]: Agentic AI, Gen AI, Prompt Engineering and RL" by Hadelin de Ponteves and Kirill Eremenko on Udemy.
 - v2 follows the Atari DQN setup from [Mnih et al., 2015, "Human-level control through deep reinforcement learning"](https://www.nature.com/articles/nature14236).
-- I used Claude (Anthropic's AI assistant) to help find the bug and write v2. I trained v2 in Colab, and every result on this page comes from that run and its saved model.
+- I used Claude (Anthropic's AI assistant) to help find the bug. I rewrote the notebook, trained v2 in Colab, and every result on this page comes from that run and its saved model.
