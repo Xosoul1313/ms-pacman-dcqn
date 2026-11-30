@@ -62,4 +62,4 @@ Before the full run, v2 was run end to end for 8,000 steps on a CPU to check tha
 
 ## How this was fixed
 
-I used Claude (Anthropic's AI assistant) to help diagnose the training failure and write the v2 notebook. I ran the training in Colab, and the v1 notebook is kept unchanged so the before and after can be compared.
+I used Claude (Anthropic's AI assistant) to help diagnose the training failure. Then I rewrote the notebook, ran the training in Colab, and the v1 notebook is kept unchanged so the before and after can be compared.
